@@ -1,42 +1,42 @@
-# 👋 Hi, I'm Shruti MD
 
-### Computer Science Engineering Student | Aspiring Software Developer
+# Shruti MD
 
-Welcome to my GitHub repository! This space documents my software development learning journey, coding practice, and projects built using different technologies.
+**Computer Science Engineering Student | Aspiring Software Engineer**
 
-## 🎓 Education
+## About Me
+
+I am a Computer Science Engineering student at KLE Technological University, interested in software development, problem-solving, and building practical applications.
+
+## Education
 
 - **University:** KLE Technological University
+- **Branch:** Computer Science and Engineering
 - **Year:** Second Year
 - **Semester:** Third Semester
-- **Field:** Computer Science Engineering
 
-## 👩‍🏫 Learning Journey
+## Technical Skills
 
-- **Teacher:** Shradha Kapra
-- **Focus:** Programming and Software Development
+- **Programming Languages:** C++, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Tools:** Git, GitHub, Visual Studio Code
+- **Core Concepts:** Data Structures and Algorithms, Object-Oriented Programming
 
-## 💻 Technologies I'm Learning
+## Current Focus
 
-- HTML
-- CSS
-- JavaScript
-- C++
-- Git and GitHub
+- Strengthening Data Structures and Algorithms
+- Improving problem-solving skills
+- Learning backend development
+- Building practical software projects
+- Exploring open-source contributions
 
-## 🚀 Goals
+## Projects
 
-- Strengthen Data Structures and Algorithms.
-- Build practical development projects.
-- Improve problem-solving skills.
-- Contribute to open-source projects.
-- Prepare for software engineering internships.
+This repository contains my programming practice, web development work, and software projects.
 
-## 📂 Projects
+## Career Objective
 
-This repository contains my coding practice, learning resources, and development projects.
+To become a skilled software engineer by continuously learning, building meaningful projects, and solving challenging technical problems.
 
-## 🌱 My Philosophy
+---
 
-**Learn. Build. Improve. Repeat.**
-
+**Learn. Build. Improve.**
