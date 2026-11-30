@@ -39,4 +39,4 @@ To become a skilled software engineer by continuously learning, building meaning
 
 ---
 
-**Learn. Build. Improve.**
+**Learn. Build. Improve.Consistenly**
