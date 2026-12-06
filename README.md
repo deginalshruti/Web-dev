@@ -40,4 +40,4 @@ To become a skilled software engineer by continuously learning, building meaning
 ---
 
 **Learn. Build. Improve.Consistenly ......**
-<p>&hearts; coding </p>
+<p>&hearts; coding, finding solutions</p>
