@@ -11,7 +11,7 @@ I am a Computer Science Engineering student at KLE Technological University, int
 
 - **University:** KLE Technological University
 - **Branch:** Computer Science and Engineering
-- **Year:** Second Year
+- **Year:** Second Year.
 - **Semester:** Third Semester
 
 ## Technical Skills
